@@ -1,60 +1,4 @@
- <div dir="rtl"><p align="center">
-  <img src="assets/ArchiveSaaz-banner.gif" width="100%" alt="Archive-Saaz animated banner">
-</p><h1 align="center">آرشیوساز | Archive-Saaz</h1><p align="center">
-  <strong>از یک ایده تا شکل‌گیری یک کسب‌وکار</strong>
-  <br>
-  پرونده مستند توسعه یک استارتاپ؛ از تعریف مسئله و شکل‌گیری ایده تا تدوین و ارتقای طرح کسب‌وکار.
-</p>---
-
-👤 Student Profile
-
-مشخصات| اطلاعات
-نام و نام خانوادگی| [نام و نام خانوادگی]
-شماره دانشجویی| [شماره دانشجویی]
-GitHub| "پروفایل GitHub" (لینک-پروفایل)
-LinkedIn| "پروفایل LinkedIn" (لینک-پروفایل)
-Telegram ID| "@TelegramID" (لینک-تلگرام)
-
----
-
-درباره این پروژه
-
-این مخزن با هدف مستندسازی و ارائه مجموعه تکالیف پروژه استارتاپی درس [نام درس] ایجاد شده است.
-
-موضوع اصلی پروژه، توسعه ایده استارتاپی آرشیوساز است؛ پلتفرمی که امکان تبدیل محتوای منتخب کانال‌های تلگرام به یک وب‌سایت اختصاصی، ساختاریافته و قابل جست‌وجو را فراهم می‌کند.
-
-در این مخزن، مراحل مختلف شکل‌گیری و توسعه این ایده در قالب چهار تکلیف دانشگاهی ارائه شده‌اند.
-
----
-
-معرفی استارتاپ
-
-آرشیوساز؛ محتوای پراکنده، یک آرشیو منظم
-
-با افزایش حجم محتوای منتشرشده در کانال‌های تلگرام، دسترسی مجدد به مطالب ارزشمند و دسته‌بندی آن‌ها به یک چالش تبدیل شده است.
-
-آرشیوساز با هدف ساده‌سازی این فرایند طراحی شده است؛ بستری برای تبدیل محتوای منتخب تلگرام به یک آرشیو اختصاصی با ساختار مشخص و امکان جست‌وجو و دسترسی آسان.
-
----
-
-Assignment Roadmap
-
-تمرین| موضوع| مستندات| نسخه طراحی‌شده
-T1| ایده استارتاپی| "T1-Idea.html" (T1/T1-Idea.html)| "مشاهده" (T1/)
-T2| بیزینس پلن| "T2-Business-Plan.html" (T2/T2-Business-Plan.html)| "مشاهده" (T2/)
-T3| پرامپت و بیزینس پلن ارتقایافته| "T3-Prompt.md" (T3/T3-Prompt.md) · "T3-Improved-Business-Plan.html" (T3/T3-Improved-Business-Plan.html)| "مشاهده" (T3/)
-T4| حساب‌های GitHub و LinkedIn| "مشاهده مستندات" (T4/)| —
-
----
-
-<p align="center">
-  <strong>ARCHIVE-SAAZ</strong>
-  <br>
-  Turning scattered content into organized knowledge.
-  <br>
-  <sub>Startup Project · 2026</sub>
-</p></div>
-[12/5/2026 11:53 PM] Andiya: <div dir="rtl">
+<div dir="rtl">
 
 <p align="center">
   <img src="assets/banner.gif" width="100%" alt="Archive-Saaz animated banner">
@@ -68,50 +12,104 @@ T4| حساب‌های GitHub و LinkedIn| "مشاهده مستندات" (T4/)| �
   پرونده مستند توسعه یک استارتاپ؛ از تعریف مسئله و شکل‌گیری ایده تا تدوین و ارتقای طرح کسب‌وکار.
 </p>
 
----
+<hr>
 
-## 👤 Student Profile
+<h2 align="right">👤 Student Profile</h2>
 
-| مشخصات | اطلاعات |
-|---|---|
-| نام و نام خانوادگی | آندیا آسکانی |
-| شماره دانشجویی | 404303053 |
-| GitHub | [github.com/Andiya-as](https://github.com/Andiya-as) |
-| LinkedIn | [Andiya Askani](https://www.linkedin.com/in/andiya-askani-99787844b) |
-| Telegram | [@i_andiyaa](https://t.me/i_andiyaa) |
+<table dir="rtl" align="right">
+  <tr>
+    <th align="right">مشخصات</th>
+    <th align="right">اطلاعات</th>
+  </tr>
+  <tr>
+    <td align="right">نام و نام خانوادگی</td>
+    <td align="right">آندیا آسکانی</td>
+  </tr>
+  <tr>
+    <td align="right">شماره دانشجویی</td>
+    <td align="right">404303053</td>
+  </tr>
+  <tr>
+    <td align="right">GitHub</td>
+    <td align="right"><a href="https://github.com/Andiya-as">github.com/Andiya-as</a></td>
+  </tr>
+  <tr>
+    <td align="right">LinkedIn</td>
+    <td align="right"><a href="https://www.linkedin.com/in/andiya-askani-99787844b">Andiya Askani</a></td>
+  </tr>
+  <tr>
+    <td align="right">Telegram</td>
+    <td align="right"><a href="https://t.me/i_andiyaa">@i_andiyaa</a></td>
+  </tr>
+</table>
 
----
+<br clear="all">
 
-## درباره این پروژه
+<hr>
 
-این مخزن با هدف مستندسازی و ارائه مجموعه تکالیف پروژه استارتاپی درس کارگاه کامپیوتر ایجاد شده است.
+<h2 align="right">درباره این پروژه</h2>
 
-موضوع اصلی پروژه، توسعه ایده استارتاپی آرشیوساز است؛ پلتفرمی که امکان تبدیل محتوای منتخب کانال‌های تلگرام به یک وب‌سایت اختصاصی، ساختاریافته و قابل جست‌وجو را فراهم می‌کند.
+<p align="right">
+این مخزن با هدف مستندسازی و ارائه مجموعه تکالیف پروژه استارتاپی درس <strong>کارگاه کامپیوتر</strong> ایجاد شده است.
+</p>
 
+<p align="right">
+موضوع اصلی پروژه، توسعه ایده استارتاپی <strong>آرشیوساز</strong> است؛ پلتفرمی که امکان تبدیل محتوای منتخب کانال‌های تلگرام به یک وب‌سایت اختصاصی، ساختاریافته و قابل جست‌وجو را فراهم می‌کند.
+</p>
+
+<p align="right">
 در این مخزن، مراحل مختلف شکل‌گیری و توسعه این ایده در قالب چهار تکلیف دانشگاهی ارائه شده‌اند.
+</p>
 
----
+<hr>
 
-## معرفی استارتاپ
+<h2 align="right">معرفی استارتاپ</h2>
 
-آرشیوساز؛ محتوای پراکنده، یک آرشیو منظم
+<p align="right"><strong>آرشیوساز؛ محتوای پراکنده، یک آرشیو منظم</strong></p>
 
+<p align="right">
 با افزایش حجم محتوای منتشرشده در کانال‌های تلگرام، دسترسی مجدد به مطالب ارزشمند و دسته‌بندی آن‌ها به یک چالش تبدیل شده است.
+</p>
 
+<p align="right">
 آرشیوساز با هدف ساده‌سازی این فرایند طراحی شده است؛ بستری برای تبدیل محتوای منتخب تلگرام به یک آرشیو اختصاصی با ساختار مشخص و امکان جست‌وجو و دسترسی آسان.
+</p>
 
----
+<hr>
 
-## Assignment Roadmap
+<h2 align="right">Assignment Roadmap</h2>
 
-| تمرین | موضوع | فایل |
-|---|---|---|
-| T1 | ایده‌ی استارتاپی | [T1/README.md](T1/README.md) |
-| T2 | بیزینس پلن | [T2/README.md](T2/README.md) |
-| T3 | پرامپت و بیزینس پلن ارتقایافته | [T3/README.md](T3/README.md) |
-| T4 | حساب‌های GitHub و LinkedIn | [T4/README.md](T4/README.md) |
+<table dir="rtl" align="right">
+  <tr>
+    <th align="right">تمرین</th>
+    <th align="right">موضوع</th>
+    <th align="right">فایل</th>
+  </tr>
+  <tr>
+    <td align="right">T1</td>
+    <td align="right">ایده‌ی استارتاپی</td>
+    <td align="right"><a href="T1/README.md">T1/README.md</a></td>
+  </tr>
+  <tr>
+    <td align="right">T2</td>
+    <td align="right">بیزینس پلن</td>
+    <td align="right"><a href="T2/README.md">T2/README.md</a></td>
+  </tr>
+  <tr>
+    <td align="right">T3</td>
+    <td align="right">پرامپت و بیزینس پلن ارتقایافته</td>
+    <td align="right"><a href="T3/README.md">T3/README.md</a></td>
+  </tr>
+  <tr>
+    <td align="right">T4</td>
+    <td align="right">حساب‌های GitHub و LinkedIn</td>
+    <td align="right"><a href="T4/README.md">T4/README.md</a></td>
+  </tr>
+</table>
 
----
+<br clear="all">
+
+<hr>
 
 <p align="center">
   <strong>ARCHIVE-SAAZ</strong>
