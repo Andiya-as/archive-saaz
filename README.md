@@ -85,5 +85,34 @@
   </tr>
   <tr>
     <td align="right">T1</td>
-    <td align="r
-    
+    <td align="right">ایده‌ی استارتاپی</td>
+    <td align="right"><a href="T1/README.md">T1/README.md</a></td>
+  </tr>
+  <tr>
+    <td align="right">T2</td>
+    <td align="right">بیزینس پلن</td>
+    <td align="right"><a href="T2/README.md">T2/README.md</a></td>
+  </tr>
+  <tr>
+    <td align="right">T3</td>
+    <td align="right">پرامپت و بیزینس پلن ارتقایافته</td>
+    <td align="right"><a href="T3/README.md">T3/README.md</a></td>
+  </tr>
+  <tr>
+    <td align="right">T4</td>
+    <td align="right">حساب‌های GitHub و LinkedIn</td>
+    <td align="right"><a href="T4/README.md">T4/README.md</a></td>
+  </tr>
+</table>
+
+<hr>
+
+<p align="center">
+  <strong>ARCHIVE-SAAZ</strong>
+  <br>
+  Turning scattered content into organized knowledge.
+  <br>
+  <sub>Startup Project · 2026</sub>
+</p>
+
+</div>
