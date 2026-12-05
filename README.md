@@ -14,34 +14,15 @@
 
 <hr>
 
-<h2 align="right">👤 Student Profile</h2>
+## 👤 Student Profile
 
-<table dir="rtl" align="center">
-  <tr>
-    <th align="right">مشخصات</th>
-    <th align="right">اطلاعات</th>
-  </tr>
-  <tr>
-    <td align="right">نام و نام خانوادگی</td>
-    <td align="right">آندیا آسکانی</td>
-  </tr>
-  <tr>
-    <td align="right">شماره دانشجویی</td>
-    <td align="right">404303053</td>
-  </tr>
-  <tr>
-    <td align="right">GitHub</td>
-    <td align="right"><a href="https://github.com/Andiya-as">github.com/Andiya-as</a></td>
-  </tr>
-  <tr>
-    <td align="right">LinkedIn</td>
-    <td align="right"><a href="https://www.linkedin.com/in/andiya-askani-99787844b">Andiya Askani</a></td>
-  </tr>
-  <tr>
-    <td align="right">Telegram</td>
-    <td align="right"><a href="https://t.me/i_andiyaa">@i_andiyaa</a></td>
-  </tr>
-</table>
+| مشخصات | اطلاعات |
+|---|---|
+| نام و نام خانوادگی | آندیا آسکانی |
+| شماره دانشجویی | 404303053 |
+| GitHub | [github.com/Andiya-as](https://github.com/Andiya-as) |
+| LinkedIn | [Andiya Askani](https://www.linkedin.com/in/andiya-askani-99787844b) |
+| Telegram | [@i_andiyaa](https://t.me/i_andiyaa) |
 
 <hr>
 
@@ -75,37 +56,14 @@
 
 <hr>
 
-<h2 align="right">Assignment Roadmap</h2>
+## Assignment Roadmap
 
-<table dir="rtl" align="left">
-  <tr>
-    <th align="right">تمرین</th>
-    <th align="right">موضوع</th>
-    <th align="right">فایل</th>
-  </tr>
-  <tr>
-    <td align="right">T1</td>
-    <td align="right">ایده‌ی استارتاپی</td>
-    <td align="right"><a href="T1/README.md">T1/README.md</a></td>
-  </tr>
-  <tr>
-    <td align="right">T2</td>
-    <td align="right">بیزینس پلن</td>
-    <td align="right"><a href="T2/README.md">T2/README.md</a></td>
-  </tr>
-  <tr>
-    <td align="right">T3</td>
-    <td align="right">پرامپت و بیزینس پلن ارتقایافته</td>
-    <td align="right"><a href="T3/README.md">T3/README.md</a></td>
-  </tr>
-  <tr>
-    <td align="right">T4</td>
-    <td align="right">حساب‌های GitHub و LinkedIn</td>
-    <td align="right"><a href="T4/README.md">T4/README.md</a></td>
-  </tr>
-</table>
-
-<br clear="all">
+| تمرین | موضوع | فایل | نسخه‌ی طراحی‌شده |
+|---|---|---|---|
+| T1 | ایده‌ی استارتاپی | [README.md](T1/README.md) | [مشاهده](T1/T1-Idea.html) |
+| T2 | بیزینس پلن | [README.md](T2/README.md) | [مشاهده](T2/T2-Business-Plan.html) |
+| T3 | پرامپت و بیزینس پلن ارتقایافته | [README.md](T3/README.md) · [T3-Prompt.md](T3/T3-Prompt.md) | [مشاهده](T3/T3-Improved-Business-Plan.html) |
+| T4 | حساب‌های GitHub و LinkedIn | [README.md](T4/README.md) | — |
 
 <hr>
 
