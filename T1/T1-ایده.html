@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>آرشیو‌ساز؛ کانال تلگرام شما، یک کتابخانه دیجیتال</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#FFF8EC;--card:#fff;--ink:#2B2550;--mute:#6A6490;--v:#B9A8F5;--vd:#5B46C4;--b:#A9D3F7;--p:#F8C4DA;--m:#BFEBDD;--line:#ECE3D2;--sh:0 8px 24px rgba(91,70,196,.10);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1B1833;--card:#26224A;--ink:#F3EEFF;--mute:#B5AFDB;--line:#3A3566;--sh:0 8px 24px rgba(0,0,0,.3)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;align-items:center;padding:10px 16px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav b{margin-inline-end:10px;font-weight:800;color:var(--vd)}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;padding:4px 12px;border-radius:99px}
+nav a:hover,nav a.on{background:var(--v);color:#2B2550}
+section{max-width:1040px;margin:0 auto;padding:72px 20px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.4;margin:0 0 16px;font-weight:800}
+h2{font-size:clamp(24px,4vw,34px);margin:0 0 8px;font-weight:800}
+.lead{color:var(--mute);font-size:17px;max-width:640px;margin:0 0 32px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--sh)}
+.card h3{margin:8px 0 4px;font-size:18px}.card p{margin:0;color:var(--mute);font-size:15px}
+.ic{width:46px;height:46px;border-radius:16px;display:grid;place-items:center;font-size:24px}
+.c0{background:var(--v)}.c1{background:var(--b)}.c2{background:var(--p)}.c3{background:var(--m)}
+.c0,.c1,.c2,.c3{color:#2B2550}
+.hero{display:grid;gap:32px;grid-template-columns:1.1fr 1fr;align-items:center;padding-top:48px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+.tag{display:inline-block;background:var(--m);color:#1F4A3C;border-radius:99px;padding:2px 14px;font-size:14px;margin-bottom:14px}
+.btn{display:inline-block;background:var(--vd);color:#fff;text-decoration:none;padding:12px 26px;border-radius:99px;font-weight:600;box-shadow:var(--sh)}
+.btn.o{background:transparent;color:var(--vd);border:2px solid var(--v);box-shadow:none;margin-inline-start:8px}
+.vis{display:grid;grid-template-columns:1fr 36px 1fr;align-items:center;gap:6px}
+.chat{background:var(--b);border-radius:24px;padding:14px;display:flex;flex-direction:column;gap:8px;transform:rotate(-1.5deg)}
+.bub{background:#fff;color:#2B2550;border-radius:14px;padding:6px 10px;font-size:12px;animation:fl 5s ease-in-out infinite}
+.bub:nth-child(2){margin-inline-start:18px;animation-delay:.7s}.bub:nth-child(3){animation-delay:1.4s}.bub:nth-child(4){margin-inline-start:10px;animation-delay:2.1s}
+@keyframes fl{50%{transform:translateY(-4px)}}
+.site{background:var(--card);border:2px solid var(--v);border-radius:24px;padding:14px;box-shadow:var(--sh)}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.chip{font-size:11px;border-radius:99px;padding:0 9px;color:#2B2550}
+.line{height:8px;border-radius:9px;background:var(--line);margin:7px 0}
+.arrow{font-size:26px;text-align:center;color:var(--vd)}
+.quote{background:var(--p);color:#4A1F36;border-radius:24px;padding:20px 24px;font-size:18px;font-weight:600;margin-top:24px}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));counter-reset:s;position:relative}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 12px;text-align:center;font-size:14px;box-shadow:var(--sh)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;margin:0 auto 8px;font-weight:800;background:var(--v);color:#2B2550}
+.demo input{width:100%;font:inherit;padding:12px 18px;border-radius:99px;border:2px solid var(--v);background:var(--card);color:var(--ink);margin-bottom:12px}
+.res{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.res small{color:var(--mute);margin-inline-start:auto}
+.split{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tbl{overflow-x:auto;border-radius:24px;border:1px solid var(--line);background:var(--card);box-shadow:var(--sh)}
+table{width:100%;border-collapse:collapse;min-width:520px;text-align:center}
+th,td{padding:12px 10px;border-bottom:1px solid var(--line);font-size:15px}
+td:first-child,th:first-child{text-align:right}
+th{background:var(--v);color:#2B2550}th:nth-child(3){background:var(--p)}th:nth-child(4){background:var(--m)}
+tr:last-child td{border-bottom:0}
+.tl{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));position:relative}
+.ph{border-top:6px solid var(--v)}.ph:nth-child(2){border-color:var(--p)}.ph:nth-child(3){border-color:var(--m)}
+.ph ul{margin:10px 0 0;padding-inline-start:20px;color:var(--mute);font-size:15px}
+.note{background:var(--m);color:#1F4A3C;border-radius:20px;padding:14px 18px;font-size:14px;margin-top:20px}
+.end{text-align:center;background:linear-gradient(135deg,var(--v),var(--b) 50%,var(--m));color:#2B2550;border-radius:32px;max-width:960px;margin:0 auto 60px;padding:56px 20px}
+.end h2{font-size:clamp(26px,5vw,40px)}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 32px}
+.rv{opacity:0;transform:translateY(14px);transition:.6s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.bub{animation:none}html{scroll-behavior:auto}}
+.ver{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start;padding:12px 16px;background:var(--bg);border-bottom:1px solid var(--line)}.ver a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:5px 16px;border-radius:99px;border:2px solid var(--v)}.ver a:hover{background:var(--m)}.ver a[aria-current]{background:var(--v);color:#2B2550}.ver a:focus-visible{outline:3px solid var(--vd);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="ver" role="navigation" aria-label="نسخه‌ها"><a href="T1-%D8%A7%DB%8C%D8%AF%D9%87.html" aria-current="page">T1 ایده</a><a href="T2-%D8%A8%DB%8C%D8%B2%DB%8C%D9%86%D8%B3-%D9%BE%D9%84%D9%86.html">T2 بیزینس پلن</a><a href="T3-%D8%A8%DB%8C%D8%B2%DB%8C%D9%86%D8%B3-%D9%BE%D9%84%D9%86-%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C.html">T3 بیزینس پلن حرفه‌ای</a></div>
+<nav id="nav"><b>آرشیو‌ساز</b></nav>
+
+<section id="home" class="hero">
+ <div>
+  <span class="tag">نسخه معرفی ایده · T1</span>
+  <h1>کانال تلگرام شما، کتابخانه‌ای که همیشه پیدا می‌شود</h1>
+  <p class="lead">پلتفرمی که پست‌های منتخب کانال را به وب‌سایت اختصاصی، منظم و قابل جست‌وجو تبدیل می‌کند؛ بدون ساخت دستی سایت.</p>
+  <a class="btn" href="#problem">شروع معرفی</a><a class="btn o" href="#how">نحوه عملکرد</a>
+ </div>
+ <div class="vis" aria-hidden="true">
+  <div class="chat"><div class="bub">آموزش ری‌اکت ۱۴۰۱…</div><div class="bub">فایل پیوست؟</div><div class="bub">کدوم پست بود؟</div><div class="bub">لینک قدیمی گم شد</div></div>
+  <div class="arrow">◀</div>
+  <div class="site"><b style="font-size:14px">کتابخانه کانال</b><div class="chips"><span class="chip c0">آموزش</span><span class="chip c2">ابزار</span><span class="chip c3">منابع</span></div><div class="line"></div><div class="line" style="width:70%"></div><div class="line" style="width:85%"></div></div>
+ </div>
+</section>
+
+<section id="problem">
+ <h2>مسئله: ارزش‌ها در میان پیام‌ها گم می‌شوند</h2>
+ <p class="lead">سال‌ها محتوای خوب منتشر می‌شود، اما تلگرام برای آرشیو ساختاریافته طراحی نشده است.</p>
+ <div class="grid" id="pains"></div>
+ <div class="quote">مثال واقعی: کاربری به کانالی آموزشی می‌پیوندد و دنبال یک آموزش مشخص از دو سال پیش است. تنها راه، اسکرول طولانی یا جست‌وجوی حدسی کلمات است؛ بیشتر کاربران همان‌جا منصرف می‌شوند.</div>
+</section>
+
+<section id="solution">
+ <h2>راهکار: از کانال به وب‌سایت اختصاصی</h2>
+ <p class="lead">اتصال کانال، انتخاب پست‌های ارزشمند و انتشار خودکار در یک آرشیو دسته‌بندی‌شده. جست‌وجوی نمونه را امتحان کنید:</p>
+ <div class="card demo">
+  <input id="q" placeholder="جست‌وجو در آرشیو نمونه…" aria-label="جست‌وجو">
+  <div id="res"></div>
+  <p style="font-size:13px;margin-top:10px">داده‌های بالا فقط برای نمایش تجربه محصول هستند.</p>
+ </div>
+</section>
+
+<section id="how">
+ <h2>محصول چگونه کار می‌کند؟</h2>
+ <p class="lead">هفت گام از اتصال تا آرشیو قابل جست‌وجو.</p>
+ <div class="steps" id="steps"></div>
+ <div class="note"><b>ملاحظات فنی تلگرام:</b> ربات برای دریافت پست‌های جدید باید در کانال ادمین باشد. ربات‌ها به تاریخچه قدیمی دسترسی ندارند؛ برای آرشیو چندساله، ورود از طریق خروجی رسمی تلگرام (Export) در نظر گرفته می‌شود. دانلود فایل از طریق ربات محدودیت حجم دارد و رسانه‌های بزرگ می‌توانند به‌صورت پیوند به تلگرام نمایش داده شوند.</div>
+</section>
+
+<section id="features">
+ <h2>قابلیت‌های کلیدی</h2>
+ <p class="lead">هر چیزی که یک کتابخانه دیجیتال زنده لازم دارد.</p>
+ <div class="grid" id="feats"></div>
+ <h3 style="margin:36px 0 12px">در مسیر توسعه: هوش مصنوعی <span class="tag" style="margin:0 6px">آینده محصول</span></h3>
+ <div class="grid" id="ai"></div>
+</section>
+
+<section id="users">
+ <h2>مخاطبان هدف و سناریوهای استفاده</h2>
+ <p class="lead">هر کانالی که محتوای ماندگار تولید می‌کند، به کتابخانه نیاز دارد.</p>
+ <div class="grid" id="uc"></div>
+</section>
+
+<section id="value">
+ <h2>ارزش پیشنهادی</h2>
+ <div class="split">
+  <div class="card c0"><div class="ic c1">👤</div><h3>برای صاحبان کانال</h3><p style="color:#2B2550">تبدیل محتوای چندساله به یک دارایی دیجیتال مستقل، منظم، قابل جست‌وجو و قابل توسعه، بدون ساخت دستی وب‌سایت و مدیریت جداگانه محتوا.</p></div>
+  <div class="card c3"><div class="ic c2">🔎</div><h3>برای مخاطبان</h3><p style="color:#1F4A3C">دسترسی سریع و آسان به محتوای موردنظر، بدون نیاز به جست‌وجو میان هزاران پیام تلگرام.</p></div>
+ </div>
+ <div class="quote" style="text-align:center;font-size:22px">شعار: «هر پست، جایی که پیدا شود.»</div>
+</section>
+
+<section id="plans">
+ <h2>مدل درآمدی و پلن‌ها</h2>
+ <p class="lead">اشتراکی (SaaS) با سه پلن. قیمت‌گذاری پس از تحقیق بازار تعیین می‌شود.</p>
+ <div class="tbl"><table>
+  <thead><tr><th>امکانات</th><th>Free</th><th>Pro</th><th>Business</th></tr></thead>
+  <tbody id="tb"></tbody>
+ </table></div>
+</section>
+
+<section id="edge">
+ <h2>مزیت رقابتی</h2>
+ <p class="lead">ما فقط محتوا را منتقل نمی‌کنیم؛ آن را به کتابخانه تبدیل می‌کنیم.</p>
+ <div class="grid" id="edges"></div>
+</section>
+
+<section id="roadmap">
+ <h2>چشم‌انداز و نقشه راه</h2>
+ <p class="lead">سه مرحله، از ابزار ساده تا پلتفرم مدیریت دانش.</p>
+ <div class="tl">
+  <div class="card ph"><h3>مرحله اول</h3><p>تبدیل کانال به وب‌سایت اختصاصی و آرشیو قابل جست‌وجو.</p><ul><li>اتصال کانال</li><li>دسته‌بندی و هشتگ</li><li>انتشار خودکار</li></ul></div>
+  <div class="card ph"><h3>مرحله دوم</h3><p>امکانات هوشمند، تحلیل محتوا، سئو و مدیریت پیشرفته.</p><ul><li>پیشنهاد دسته‌بندی و تگ</li><li>خلاصه‌سازی</li><li>جست‌وجوی معنایی</li></ul></div>
+  <div class="card ph"><h3>مرحله سوم</h3><p>پلتفرم جامع مدیریت دانش و انتشار چندکاناله.</p><ul><li>اتصال به سایر پلتفرم‌ها</li><li>انتشار چندکاناله</li><li>مدیریت دانش تیمی</li></ul></div>
+ </div>
+</section>
+
+<section id="end" style="padding-bottom:0">
+ <div class="end">
+  <h2>محتوای شما ارزش ماندن دارد</h2>
+  <p style="max-width:560px;margin:0 auto 24px;font-size:17px">مشکل روشن است، راهکار ساده است و مسیر رشد مشخص. آرشیو‌ساز کانال‌ها را از جریان زودگذر پیام‌ها به دارایی ماندگار می‌رساند.</p>
+  <a class="btn" href="#home">بازگشت به ابتدا</a>
+ </div>
+</section>
+<footer>آرشیو‌ساز؛ نسخه معرفی ایده. محتوای این صفحه مفهومی است و آمار یا ادعای اثبات‌شده ندارد.</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const card=(i,c,t,p)=>`<div class="card rv"><div class="ic ${c}">${i}</div><h3>${t}</h3><p>${p}</p></div>`;
+const fill=(id,a)=>$(id).innerHTML=a.map((x,i)=>card(x[0],'c'+(i%4),x[1],x[2])).join('');
+fill('pains',[
+['🕳️','مطالب قدیمی پیدا نمی‌شوند','پست‌های جدید، قدیمی‌ها را زیر خود دفن می‌کنند.'],
+['🗂️','ساختار و دسته‌بندی ندارد','محتوا به ترتیب زمان است، نه موضوع.'],
+['⏳','زمان‌بر برای مخاطب','یافتن یک آموزش یا فایل، اسکرول طولانی می‌خواهد.'],
+['🧱','ساخت کتابخانه دشوار است','صاحب کانال ابزار ساده‌ای برای تبدیل پست‌ها به منبع ندارد.'],
+['🌐','بیرون از تلگرام دیده نمی‌شود','محتوا در موتورهای جست‌وجو و خارج از اپ قابل دسترس نیست.']]);
+$('steps').innerHTML=['اتصال کانال تلگرام','انتخاب قالب و ساخت سایت','تعریف دسته‌بندی‌ها','انتخاب پست‌های قابل انتشار','تشخیص دسته با هشتگ یا انتخاب دستی','انتشار خودکار در سایت','قرارگیری در آرشیو و جست‌وجو'].map(t=>`<div class="step rv">${t}</div>`).join('');
+fill('feats',[
+['⚡','انتشار خودکار محتوا','پست‌های منتخب بدون کار دستی منتشر می‌شوند.'],
+['📚','آرشیو هوشمند','ساختاردهی به محتوای چندساله.'],
+['🏷️','دسته‌بندی خودکار و دستی','بر اساس هشتگ یا انتخاب ادمین.'],
+['🔍','جست‌وجوی سریع','پیدا کردن مطلب در چند ثانیه.'],
+['🌍','دامنه اختصاصی','نشانی مستقل با نام برند شما.'],
+['🎨','طراحی اختصاصی سایت','قالب‌های آماده و شخصی‌سازی.'],
+['📈','SEO و ایندکس شدن','صفحه مستقل برای هر مطلب.'],
+['🖼️','مدیریت رسانه‌ها','تصویر، فایل و ویدیو در یک جا.'],
+['🔗','نمایش مطالب مرتبط','هدایت خواننده به مطلب بعدی.'],
+['🧩','مدیریت چند کانال','چند کانال در یک حساب.']]);
+fill('ai',[
+['🤖','پیشنهاد دسته‌بندی','پیشنهاد خودکار موضوع هر پست.'],
+['🏷️','استخراج تگ','تشخیص برچسب‌های مهم از متن.'],
+['📝','خلاصه‌سازی','چکیده کوتاه برای هر مطلب.'],
+['🧠','جست‌وجوی معنایی','پیدا کردن بر اساس مفهوم، نه فقط کلمه.']]);
+fill('uc',[
+['💻','برنامه‌نویسی و تکنولوژی','آموزش‌های ماه‌ها پیش، در یک مسیر یادگیری مرتب می‌شوند.'],
+['🍳','آشپزی و هنر','دستورها بر اساس نوع غذا یا مواد اولیه جست‌وجو می‌شوند.'],
+['🛠️','ابزار و نرم‌افزار','هر ابزار با دسته‌بندی کاربرد و مطالب مرتبط معرفی می‌شود.'],
+['📖','کتاب و منابع آموزشی','کتابخانه‌ای از معرفی‌ها بر اساس موضوع و نویسنده.'],
+['🎬','فیلم و محتوای رسانه‌ای','معرفی‌ها بر اساس ژانر و موضوع قابل مرور است.'],
+['📰','اخبار و تحلیل','تحلیل‌های ماندگار از جریان خبری جدا و موضوع‌بندی می‌شوند.'],
+['🎯','کانال‌های تخصصی','مرجع موضوعی قابل ارجاع برای جامعه تخصصی.']]);
+fill('edges',[
+['📘','کتابخانه، نه فقط انتقال','محتوا به منبع دیجیتال ساختاریافته تبدیل می‌شود.'],
+['🏛️','آرشیو چندساله مرتب','ساختاردهی به پست‌های قدیمی.'],
+['✨','جست‌وجوی بهتر','تجربه‌ای که تلگرام ندارد.'],
+['🔄','یک مدیریت، نه دو','حذف کار دستی دو پلتفرم.'],
+['🚀','سایت بدون کدنویسی','وب‌سایت اختصاصی برای همه.'],
+['💎','دارایی مستقل','محتوا به پلتفرم خاصی وابسته نیست.']]);
+const Y='✓',N='—';
+$('tb').innerHTML=[
+['کانال','یک کانال','یک کانال','چند کانال'],
+['انتشار ماهانه','محدود','بیشتر','بیشتر'],
+['نشانی سایت','زیردامنه','دامنه اختصاصی','دامنه اختصاصی'],
+['جست‌وجوی پیشرفته',N,Y,Y],['SEO',N,Y,Y],['شخصی‌سازی',N,Y,Y],
+['چند ادمین',N,N,Y],['بکاپ',N,N,Y],['مدیریت پیشرفته',N,N,Y],['طراحی اختصاصی',N,N,Y]
+].map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+const data=[['آموزش ری‌اکت: شروع سریع','#آموزش'],['معرفی ابزار مدیریت پروژه','#ابزار'],['فایل PDF راهنمای گیت','#منابع'],['دستور پخت نان خانگی','#آشپزی'],['خلاصه کتاب عادت‌های اتمی','#کتاب']];
+const show=v=>$('res').innerHTML=data.filter(d=>(d[0]+d[1]).includes(v.trim())).map(d=>`<div class="res">📄 ${d[0]}<small>${d[1]}</small></div>`).join('')||'<div class="res">نتیجه‌ای یافت نشد. عبارت دیگری امتحان کنید.</div>';
+show('');$('q').oninput=e=>show(e.target.value);
+const secs=[['home','خانه'],['problem','مسئله'],['solution','راهکار'],['how','عملکرد'],['features','قابلیت‌ها'],['users','مخاطبان'],['value','ارزش'],['plans','پلن‌ها'],['edge','مزیت'],['roadmap','نقشه راه']];
+$('nav').insertAdjacentHTML('beforeend',secs.map(s=>`<a href="#${s[0]}" data-s="${s[0]}">${s[1]}</a>`).join(''));
+const links=[...document.querySelectorAll('nav a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in')}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(x=>io.observe(x));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.dataset.s===e.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(s=>so.observe($(s[0])));
+</script>
+</body>
+</html>
