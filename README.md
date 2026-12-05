@@ -1,4 +1,4 @@
-[12/5/2026 11:44 PM] Andiya: <div dir="rtl"><p align="center">
+ <div dir="rtl"><p align="center">
   <img src="assets/ArchiveSaaz-banner.gif" width="100%" alt="Archive-Saaz animated banner">
 </p><h1 align="center">آرشیوساز | Archive-Saaz</h1><p align="center">
   <strong>از یک ایده تا شکل‌گیری یک کسب‌وکار</strong>
