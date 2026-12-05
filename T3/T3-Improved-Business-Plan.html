@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>آرشیو‌ساز؛ بیزینس پلن حرفه‌ای</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#FFF8EC;--card:#fff;--ink:#2B2550;--mute:#6A6490;--v:#B9A8F5;--vd:#5B46C4;--b:#A9D3F7;--p:#F8C4DA;--m:#BFEBDD;--line:#ECE3D2;--sh:0 8px 24px rgba(91,70,196,.10);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1B1833;--card:#26224A;--ink:#F3EEFF;--mute:#B5AFDB;--line:#3A3566;--sh:0 8px 24px rgba(0,0,0,.3)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;align-items:center;padding:10px 16px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav b{margin-inline-end:10px;font-weight:800;color:var(--vd)}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;padding:4px 12px;border-radius:99px}
+nav a:hover,nav a.on{background:var(--v);color:#2B2550}
+section{max-width:1040px;margin:0 auto;padding:72px 20px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.4;margin:0 0 16px;font-weight:800}
+h2{font-size:clamp(24px,4vw,34px);margin:0 0 8px;font-weight:800}
+.lead{color:var(--mute);font-size:17px;max-width:640px;margin:0 0 32px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--sh)}
+.card h3{margin:8px 0 4px;font-size:18px}.card p{margin:0;color:var(--mute);font-size:15px}
+.ic{width:46px;height:46px;border-radius:16px;display:grid;place-items:center;font-size:24px}
+.c0{background:var(--v)}.c1{background:var(--b)}.c2{background:var(--p)}.c3{background:var(--m)}
+.c0,.c1,.c2,.c3{color:#2B2550}
+.hero{display:grid;gap:32px;grid-template-columns:1.1fr 1fr;align-items:center;padding-top:48px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+.tag{display:inline-block;background:var(--m);color:#1F4A3C;border-radius:99px;padding:2px 14px;font-size:14px;margin-bottom:14px}
+.btn{display:inline-block;background:var(--vd);color:#fff;text-decoration:none;padding:12px 26px;border-radius:99px;font-weight:600;box-shadow:var(--sh)}
+.btn.o{background:transparent;color:var(--vd);border:2px solid var(--v);box-shadow:none;margin-inline-start:8px}
+.vis{display:grid;grid-template-columns:1fr 36px 1fr;align-items:center;gap:6px}
+.chat{background:var(--b);border-radius:24px;padding:14px;display:flex;flex-direction:column;gap:8px;transform:rotate(-1.5deg)}
+.bub{background:#fff;color:#2B2550;border-radius:14px;padding:6px 10px;font-size:12px;animation:fl 5s ease-in-out infinite}
+.bub:nth-child(2){margin-inline-start:18px;animation-delay:.7s}.bub:nth-child(3){animation-delay:1.4s}.bub:nth-child(4){margin-inline-start:10px;animation-delay:2.1s}
+@keyframes fl{50%{transform:translateY(-4px)}}
+.site{background:var(--card);border:2px solid var(--v);border-radius:24px;padding:14px;box-shadow:var(--sh)}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.chip{font-size:11px;border-radius:99px;padding:0 9px;color:#2B2550}
+.line{height:8px;border-radius:9px;background:var(--line);margin:7px 0}
+.arrow{font-size:26px;text-align:center;color:var(--vd)}
+.quote{background:var(--p);color:#4A1F36;border-radius:24px;padding:20px 24px;font-size:18px;font-weight:600;margin-top:24px}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));counter-reset:s;position:relative}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 12px;text-align:center;font-size:14px;box-shadow:var(--sh)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;margin:0 auto 8px;font-weight:800;background:var(--v);color:#2B2550}
+.demo input{width:100%;font:inherit;padding:12px 18px;border-radius:99px;border:2px solid var(--v);background:var(--card);color:var(--ink);margin-bottom:12px}
+.res{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.res small{color:var(--mute);margin-inline-start:auto}
+.split{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tbl{overflow-x:auto;border-radius:24px;border:1px solid var(--line);background:var(--card);box-shadow:var(--sh)}
+table{width:100%;border-collapse:collapse;min-width:520px;text-align:center}
+th,td{padding:12px 10px;border-bottom:1px solid var(--line);font-size:15px}
+td:first-child,th:first-child{text-align:right}
+th{background:var(--v);color:#2B2550}th:nth-child(3){background:var(--p)}th:nth-child(4){background:var(--m)}
+tr:last-child td{border-bottom:0}
+.tl{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));position:relative}
+.ph{border-top:6px solid var(--v)}.ph:nth-child(2){border-color:var(--p)}.ph:nth-child(3){border-color:var(--m)}
+.ph ul{margin:10px 0 0;padding-inline-start:20px;color:var(--mute);font-size:15px}
+.note{background:var(--m);color:#1F4A3C;border-radius:20px;padding:14px 18px;font-size:14px;margin-top:20px}
+.end{text-align:center;background:linear-gradient(135deg,var(--v),var(--b) 50%,var(--m));color:#2B2550;border-radius:32px;max-width:960px;margin:0 auto 60px;padding:56px 20px}
+.end h2{font-size:clamp(26px,5vw,40px)}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 32px}
+.rv{opacity:0;transform:translateY(14px);transition:.6s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.bub{animation:none}html{scroll-behavior:auto}}
+.pl{border-top:6px solid var(--v)}.pl.p1{border-color:var(--p)}.pl.p2{border-color:var(--m)}.pl ul{margin:8px 0 0;padding-inline-start:20px;color:var(--mute);font-size:15px}.flow{display:grid;gap:12px;grid-template-columns:1fr 40px 1fr;align-items:start}@media(max-width:700px){.flow{grid-template-columns:1fr}.flow .arrow{transform:rotate(-90deg)}}.badge{display:inline-block;background:var(--p);color:#4A1F36;border-radius:99px;padding:0 12px;font-size:13px;margin-inline-start:6px}.mini{list-style:none;margin:10px 0 0;padding:0;font-size:15px;color:var(--mute)}.mini li{padding:5px 0;border-top:1px solid var(--line)}.t1 td:first-child{font-weight:800}.pr{font-size:20px;font-weight:800;color:var(--vd);margin:6px 0}.bars{display:grid;gap:10px;margin-top:14px}.bar{display:grid;grid-template-columns:100px 1fr;gap:10px;align-items:center;font-size:14px}.bar i{display:block;height:22px;border-radius:99px;min-width:4px}.bar span{display:block;font-size:12px;color:var(--mute)}.calc label{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0;font-size:15px}.calc input,.calc select{width:110px;font:inherit;padding:6px 12px;border-radius:99px;border:2px solid var(--v);background:var(--card);color:var(--ink)}.net{font-size:20px;font-weight:800;margin-top:10px}h3{margin:20px 0 8px}.t1{text-align:right}th,td{text-align:right;vertical-align:top}
+.ver{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start;padding:12px 16px;background:var(--bg);border-bottom:1px solid var(--line)}.ver a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:5px 16px;border-radius:99px;border:2px solid var(--v)}.ver a:hover{background:var(--m)}.ver a[aria-current]{background:var(--v);color:#2B2550}.ver a:focus-visible{outline:3px solid var(--vd);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="ver" role="navigation" aria-label="نسخه‌ها"><a href="T1-%D8%A7%DB%8C%D8%AF%D9%87.html">T1 ایده</a><a href="T2-%D8%A8%DB%8C%D8%B2%DB%8C%D9%86%D8%B3-%D9%BE%D9%84%D9%86.html">T2 بیزینس پلن</a><a href="T3-%D8%A8%DB%8C%D8%B2%DB%8C%D9%86%D8%B3-%D9%BE%D9%84%D9%86-%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C.html" aria-current="page">T3 بیزینس پلن حرفه‌ای</a></div>
+<nav id="nav"><b>آرشیو‌ساز</b></nav>
+
+<section id="home" class="hero">
+ <div>
+  <span class="tag">بیزینس پلن حرفه‌ای · T3</span>
+  <h1>آرشیو‌ساز: زیرساخت انتشار مستقل برای کانال‌های تلگرام</h1>
+  <p class="lead">خلاصه اجرایی: سرویس ابری که پست‌های منتخب کانال را به کتابخانه‌ی قابل جست‌وجو و دارای سئو تبدیل می‌کند. فرض کلیدی هنوز اثبات نشده: مدیران کانال حاضرند برای آرشیو پول بدهند.</p>
+  <a class="btn" href="#s1">نقد نسخه قبلی</a><a class="btn o" href="#s8">پلن‌ها</a>
+ </div>
+ <div class="card" style="transform:rotate(1.5deg)"><div class="ic c3">🧭</div><h3>چهار نوع اطلاعات</h3><p>هر گزاره با یکی از برچسب‌ها می‌آید: <span class="badge" style="background:var(--b)">مستند</span><span class="badge" style="background:var(--m)">برآورد</span><span class="badge">فرضیه</span><span class="badge" style="background:var(--v)">پیشنهاد</span></p></div>
+</section>
+
+<section id="s1">
+ <h2>۱. نقد نسخه قبلی</h2>
+ <p class="lead">ضعف‌های نسخه مقدماتی و اصلاحی که در این سند اعمال شده است.</p>
+ <div class="tbl"><table class="t1" style="min-width:680px"><tr><th>ضعف</th><th>اثر</th><th>اصلاح در این نسخه</th></tr>
+  <tr><td>بازار «کانال‌های محتوایی» کلی بود</td><td>تمرکز و پیام بازاریابی مبهم</td><td>بازار ابتدایی و سه پرسونا (فصل ۴ و ۵)</td></tr>
+  <tr><td>رقبا فقط دسته‌ای و بدون نمونه واقعی</td><td>مزیت رقابتی بی‌پشتوانه</td><td>جدول رقبا با منبع و برچسب راستی‌آزمایی</td></tr>
+  <tr><td>پلن‌ها بدون منطق ارتقا و هزینه</td><td>درآمد غیرقابل پیش‌بینی</td><td>دلیل ارتقا و متغیر هزینه برای هر پلن</td></tr>
+  <tr><td>بازاریابی بدون شاخص</td><td>اندازه‌گیری ناممکن</td><td>قیف با KPI برای هر مرحله</td></tr>
+  <tr><td>ریسک وابستگی به تلگرام ناقص</td><td>تهدید اصلی نادیده مانده</td><td>جدول امکان‌پذیری و ریسک با نشانه هشدار</td></tr>
+  <tr><td>مالی بدون سناریو</td><td>سربه‌سر نامعلوم</td><td>مدل سه‌سناریویی تعاملی</td></tr>
+ </table></div>
+</section>
+
+<section id="s2">
+ <h2>۲ و ۳. مسئله، ارزش و جایگاه</h2>
+ <p class="lead">محتوای ماندگار در جریان زمانی تلگرام گم می‌شود؛ جست‌وجو و موضوع‌بندی ضعیف است و موتورهای جست‌وجو آن را نمی‌بینند <span class="badge">فرضیه</span></p>
+ <div class="grid" id="pos"></div>
+ <div class="note"><b>جایگاه پیشنهادی <span class="badge" style="background:#fff">پیشنهاد</span>:</b> «کتابخانه دانش کانال». سایت‌ساز بودن مزیت پایدار نیست و قابل کپی است. پیام: «هر پستی که ارزش دوباره پیدا شدن دارد، یک صفحه‌ی ماندگار شود.»</div>
+</section>
+
+<section id="s4">
+ <h2>۴. بازار و اندازه فرصت</h2>
+ <p class="lead">عدد TAM/SAM/SOM معتبر در دسترس نیست و جعل نمی‌شود.</p>
+ <div class="tbl"><table class="t1"><tr><th>بخش</th><th>تناسب</th><th>احتمال پرداخت</th></tr>
+  <tr><td>آموزشی و دانشگاهی</td><td>بالا</td><td>متوسط (بودجه محدود)</td></tr>
+  <tr><td>تکنولوژی و برنامه‌نویسی</td><td>بالا</td><td>بالا</td></tr>
+  <tr><td>کتاب و مطالعه</td><td>بالا</td><td>متوسط</td></tr>
+  <tr><td>تخصصی و حرفه‌ای</td><td>بالا</td><td>بالا</td></tr>
+  <tr><td>آشپزی و سبک زندگی</td><td>متوسط</td><td>متوسط</td></tr>
+  <tr><td>خبری، فیلم و سرگرمی</td><td>پایین (محتوای زودگذر)</td><td>پایین</td></tr>
+ </table></div>
+ <div class="note"><b>روش برآورد <span class="badge" style="background:#fff">پیشنهاد</span>:</b> TAM = کانال‌های فعال با محتوای ماندگار × ARPU؛ SAM = فقط بازار جغرافیایی و زبان هدف؛ SOM = ظرفیت جذب در ۱۲ ماه. داده لازم: شمارش کانال‌ها با ابزارهای فهرست کانال و نمونه‌گیری مصاحبه‌ای. همه‌ی جدول بالا <span class="badge" style="background:#fff">فرضیه</span> است.</div>
+ <h3>آزمایش‌های اعتبارسنجی</h3>
+ <div class="tbl"><table class="t1"><tr><th>آزمایش</th><th>روش</th><th>شاخص موفقیت (هدف برنامه‌ریزی)</th></tr>
+  <tr><td>مصاحبه</td><td>۲۰ مدیر کانال از بخش‌های اول</td><td>۸ نفر مسئله را فوری بدانند</td></tr>
+  <tr><td>Landing Page</td><td>صفحه با دکمه «لیست انتظار»</td><td>۵٪ تبدیل بازدید به ثبت‌نام</td></tr>
+  <tr><td>تمایل به پرداخت</td><td>پیش‌فروش Pro با قیمت آزمایشی</td><td>۱۰ پیش‌پرداخت</td></tr>
+  <tr><td>MVP</td><td>۵ کانال همکار</td><td>۳ کانال پس از ۴ هفته فعال بمانند</td></tr>
+ </table></div>
+</section>
+
+<section id="s5">
+ <h2>۵. پرسونای مشتری</h2>
+ <p class="lead">سه شخصیت نمونه <span class="badge">فرضیه</span> برای مصاحبه‌ها.</p>
+ <div class="grid" id="per"></div>
+</section>
+
+<section id="s6">
+ <h2>۶. تحلیل رقبا</h2>
+ <p class="lead">بررسی تاریخ ۵ دسامبر ۲۰۲۶. هر جا منبع رسمی دیده نشده، «راستی‌آزمایی» آمده است.</p>
+ <div class="tbl"><table class="t1" style="min-width:860px"><tr><th>محصول</th><th>گروه</th><th>عملکرد</th><th>محدودیت</th><th>تفاوت با ما</th></tr>
+  <tr><td>Telepage</td><td>مستقیم / خودمیزبان</td><td><span class="badge" style="background:var(--b)">مستند</span> PHP با ربات و webhook؛ کارت، جست‌وجو، برچسب، خلاصه هوشمند</td><td>نصب توسط کاربر؛ ابزار وارد کردن تاریخچه نیاز به تنظیم دستی دارد</td><td>ما سرویس ابری بدون نصب</td></tr>
+  <tr><td>Chanify</td><td>مستقیم <span class="badge">راستی‌آزمایی</span></td><td>در Product Hunt: تبدیل کانال عمومی به سایت قابل جست‌وجو</td><td>جزئیات و قیمت بررسی نشد</td><td>باید بررسی مستقیم شود</td></tr>
+  <tr><td>V.PAGE</td><td>مستقیم نسبی <span class="badge">راستی‌آزمایی</span></td><td>صفحه‌ی تبلیغاتی از لینک کانال</td><td>نه آرشیو کامل</td><td>ما آرشیو و دسته‌بندی</td></tr>
+  <tr><td>TG.PAGE، ProtoPlex، Webmorp.art</td><td>نامشخص</td><td>منبع کافی یافت نشد</td><td>—</td><td>قبل از انتشار بررسی رسمی لازم است</td></tr>
+  <tr><td>tg2zola، BroadcastChannel</td><td>متن‌باز <span class="badge">راستی‌آزمایی</span></td><td>تولید سایت ایستا یا میکروبلاگ از کانال</td><td>نیاز به دانش فنی و میزبانی</td><td>مدیریت بصری و پشتیبانی</td></tr>
+  <tr><td>Elfsight، Jotform</td><td>غیرمستقیم</td><td><span class="badge" style="background:var(--b)">مستند</span> ویجت نمایش فید کانال عمومی</td><td>فید است، نه آرشیو با دسته‌بندی</td><td>ما صفحه مستقل و SEO</td></tr>
+  <tr><td>RSSHub، Make، Zapier، IFTTT، WordPress</td><td>غیرمستقیم <span class="badge">راستی‌آزمایی</span></td><td>خودکارسازی و انتشار روی سایت دلخواه</td><td>راه‌اندازی چندمرحله‌ای</td><td>ما یک‌جا و بدون ساخت جریان</td></tr>
+ </table></div>
+ <div class="note"><b>نتیجه:</b> بازار خالی نیست. نیاز اصلی «انتشار خودکار» پوشش داده شده؛ فرصت در دسته‌بندی، تجربه جست‌وجو و سهولت برای کاربر غیرفنی است.</div>
+</section>
+
+<section id="s7">
+ <h2>۷. مزیت رقابتی</h2>
+ <p class="lead">فقط موارد دشوار برای کپی، مزیت پایدارند.</p>
+ <div class="grid" id="moat"></div>
+</section>
+
+<section id="s8">
+ <h2>۸ و ۹. مدل درآمدی و پلن‌ها</h2>
+ <p class="lead">قیمت‌ها <span class="badge">فرضیه</span> و قابل آزمون‌اند. در این مرحله اشتراک ماهانه و سالانه با تخفیف پیشنهاد می‌شود؛ قیمت بر اساس تعداد کانال برای Business.</p>
+ <div class="grid">
+  <div class="card pl"><h3>Free</h3><div class="pr">۰</div><p>کانال‌های کوچک و آزمایشی</p><ul><li>یک کانال، سقف ۱۰۰ پست</li><li>زیردامنه با نشان آرشیو‌ساز</li><li>ارتقا: رسیدن به سقف</li><li>هزینه: ذخیره‌سازی رسانه</li></ul></div>
+  <div class="card pl p1"><h3>Pro</h3><div class="pr">۲۰۰ هزار تومان/ماه</div><p>مدیر کانال فعال</p><ul><li>پست‌های بیشتر، دامنه اختصاصی</li><li>SEO، جست‌وجوی پیشرفته</li><li>ارتقا: دامنه و حذف نشان</li><li>هزینه: فضا و پردازش</li></ul></div>
+  <div class="card pl p2"><h3>Business</h3><div class="pr">۸۰۰ هزار تومان/ماه</div><p>مجموعه و تیم</p><ul><li>چند کانال، چند ادمین</li><li>بکاپ و شخصی‌سازی</li><li>ارتقا: نیاز تیمی</li><li>هزینه: پشتیبانی و بکاپ</li></ul></div>
+ </div>
+ <div class="note"><b>افزودنی‌ها:</b> قالب سفارشی، فضای اضافه، خدمات مهاجرت. <b>رایگان بماند:</b> اتصال، انتشار، دسته‌بندی و جست‌وجوی پایه.</div>
+</section>
+
+<section id="s10">
+ <h2>۱۰ و ۱۱. ورود به بازار و MVP</h2>
+ <div class="tbl"><table class="t1"><tr><th>مرحله قیف</th><th>شاخص</th><th>بهبود</th></tr>
+  <tr><td>آگاهی ← ورود به سایت</td><td>بازدید و منبع</td><td>نمونه‌سایت زنده</td></tr>
+  <tr><td>ثبت‌نام ← اتصال کانال</td><td>نرخ اتصال</td><td>راهنمای سه‌مرحله‌ای</td></tr>
+  <tr><td>ساخت سایت ← استفاده مستمر</td><td>زمان تا اولین ارزش</td><td>انتخاب خودکار پست‌ها</td></tr>
+  <tr><td>استفاده ← پلن پولی</td><td>تبدیل Free به Pro</td><td>پیام ارتقا روی سقف</td></tr>
+ </table></div>
+ <div class="split" style="margin-top:16px">
+  <div class="card"><h3>در MVP <span class="badge" style="background:var(--m)">پیشنهاد</span></h3><ul class="mini"><li>اتصال کانال و انتشار خودکار</li><li>دسته‌بندی با هشتگ، آرشیو، جست‌وجو</li><li>صفحه هر مطلب با متن و تصویر</li></ul></div>
+  <div class="card"><h3>بعداً</h3><ul class="mini"><li>چند ادمین، بکاپ</li><li>ویدئو و فایل سنگین</li><li>خلاصه هوشمند و پیشنهاد مطلب</li></ul></div>
+ </div>
+ <p class="lead" style="margin-top:16px">کانال‌های جذب: همکاری با مدیران (ارزان و باکیفیت، کند)، تبلیغ تلگرامی (سریع، گران)، سئو و محتوا (کند، پایدار)، معرفی کاربران (ارزان، وابسته به رضایت).</p>
+</section>
+
+<section id="s12">
+ <h2>۱۲. نقشه راه</h2>
+ <p class="lead">زمان‌ها به تیم و منابع وابسته‌اند و بعد از تعیین تیم نهایی می‌شوند.</p>
+ <div class="tl" id="road"></div>
+</section>
+
+<section id="s13">
+ <h2>۱۳ و ۱۴. امکان‌پذیری فنی و تیم</h2>
+ <div class="tbl"><table class="t1"><tr><th>موضوع</th><th>وضعیت</th><th>توضیح</th></tr>
+  <tr><td>دریافت پست جدید و ویرایش</td><td><span class="badge" style="background:var(--b)">مستند</span></td><td>Bot API به‌روزرسانی‌های channel_post و edited_channel_post را پشتیبانی می‌کند؛ دریافت با webhook یا long polling</td></tr>
+  <tr><td>دانلود رسانه</td><td><span class="badge" style="background:var(--b)">مستند</span></td><td>getFile تا ۲۰ مگابایت</td></tr>
+  <tr><td>واردکردن تاریخچه</td><td><span class="badge">راستی‌آزمایی</span></td><td>از Bot API به‌سادگی ممکن نیست؛ راه‌حل جایگزین نیاز به بررسی دارد</td></tr>
+  <tr><td>حذف پست در تلگرام</td><td><span class="badge">راستی‌آزمایی</span></td><td>همگام‌سازی حذف باید آزمایش شود</td></tr>
+  <tr><td>حریم خصوصی و مالکیت محتوا</td><td>نیازمند مشاوره</td><td>انتشار فقط با تأیید مدیر کانال</td></tr>
+ </table></div>
+ <p class="lead" style="margin-top:16px">تیم حداقلی <span class="badge" style="background:var(--v)">پیشنهاد</span>: یک توسعه‌دهنده بک‌اند، یک فرانت‌اند/طراح، و یک مسئول رشد و پشتیبانی نیمه‌وقت.</p>
+</section>
+
+<section id="s15">
+ <h2>۱۵. مدل مالی و اقتصاد واحد</h2>
+ <p class="lead">سه سناریوی <span class="badge">فرضیه</span>. فرمول‌ها: LTV = ARPU ÷ ریزش ماهانه؛ سربه‌سر وقتی MRR از هزینه ثابت بیشتر شود؛ CAC و حاشیه سود پس از آزمون واقعی تعیین می‌شود.</p>
+ <div class="split">
+  <div class="card calc">
+   <h3>سناریو</h3>
+   <label>انتخاب <select id="sc"><option value="0">محافظه‌کارانه</option><option value="1" selected>میانه</option><option value="2">خوش‌بینانه</option></select></label>
+   <ul class="mini" id="as"></ul>
+   <label>هزینه ثابت ماهانه (میلیون تومان) <input id="fx" type="number" min="0" value="40"></label>
+   <div class="net" id="net"></div>
+  </div>
+  <div class="card"><h3>درآمد ماهانه تکرارشونده</h3><div class="bars" id="bars"></div></div>
+ </div>
+</section>
+
+<section id="s16">
+ <h2>۱۶. شاخص‌های کلیدی</h2>
+ <div class="grid" id="kpi"></div>
+</section>
+
+<section id="s17">
+ <h2>۱۷. ریسک‌ها</h2>
+ <div class="tbl"><table class="t1" style="min-width:760px"><tr><th>ریسک</th><th>احتمال / اثر</th><th>نشانه هشدار</th><th>راهکار</th></tr>
+  <tr><td>وابستگی به تلگرام</td><td>متوسط / زیاد</td><td>تغییر قوانین API</td><td>لایه انتزاعی، منبع دوم (RSS)</td></tr>
+  <tr><td>نبود تقاضا</td><td>متوسط / زیاد</td><td>ثبت‌نام بدون اتصال کانال</td><td>مصاحبه و پیش‌فروش قبل از ساخت</td></tr>
+  <tr><td>رقابت متن‌باز رایگان</td><td>بالا / متوسط</td><td>رشد پروژه‌های نصبی</td><td>سادگی و پشتیبانی</td></tr>
+  <tr><td>حقوقی و مالکیت</td><td>متوسط / زیاد</td><td>شکایت مالک محتوا</td><td>تأیید مالکیت، حذف سریع</td></tr>
+  <tr><td>هزینه رسانه</td><td>بالا / متوسط</td><td>رشد فضا بدون رشد درآمد</td><td>سقف پلن و فشرده‌سازی</td></tr>
+ </table></div>
+</section>
+
+<section id="end" style="padding-bottom:0">
+ <div class="end">
+  <h2>۱۸. جمع‌بندی و توصیه</h2>
+  <p style="max-width:640px;margin:0 auto 24px;font-size:17px">پیش از ساخت کامل، ۲۰ مصاحبه و پیش‌فروش Pro انجام شود. اگر تبدیل مناسب بود، با بخش فنی-تحصیلی و حرفه‌ای شروع کنید و تمایز را روی دسته‌بندی و جست‌وجو بگذارید.</p>
+  <a class="btn" href="#home">بازگشت به ابتدا</a>
+ </div>
+</section>
+
+<section id="src" style="padding-top:0">
+ <h2>منابع (بررسی ۵ دسامبر ۲۰۲۶)</h2>
+ <ul class="mini">
+  <li>Telegram Bots FAQ: core.telegram.org/bots/faq (دریافت به‌روزرسانی، getFile تا ۲۰ مگابایت)</li>
+  <li>Telepage: dev.to/scibilo/telepage-i-built-a-self-hosted-php-app-that-turns-any-telegram-channel-into-a-website-2i2b</li>
+  <li>Chanify: producthunt.com/products/chanify-2</li>
+  <li>V.PAGE: vc.ru/marketing/2526692-pochemu-telegram-kanal-ne-roste-i-kak-eto-ispravit</li>
+  <li>ویجت فید: jotform.com/website-widgets/telegram-feed و elfsight.com/telegram-feed-widget</li>
+ </ul>
+</section>
+<footer>آرشیو‌ساز؛ بیزینس پلن حرفه‌ای. اعداد مالی و قیمت‌ها فرضی‌اند، نه واقعیت اثبات‌شده بازار.</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const fill=(id,a)=>$(id).innerHTML=a.map((x,i)=>`<div class="card rv"><div class="ic c${i%4}">${x[0]}</div><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join('');
+fill('pos',[
+['🛠️','سایت‌ساز کانال','آسان توضیح داده می‌شود، اما قابل کپی است.'],
+['📚','کتابخانه دانش','موضوع‌بندی و جست‌وجو؛ پیشنهاد اصلی.'],
+['🗄️','سیستم آرشیو','برای کانال‌های بزرگ مفید است.'],
+['🌐','زیرساخت انتشار مستقل','چشم‌انداز بلندمدت، نه شعار شروع.']]);
+fill('per',[
+['👩‍🏫','مدرس دانشگاه','جزوه‌ها در کانال پخش شده؛ نیاز: مسیر مرتب برای دانشجو؛ مانع: بودجه.'],
+['👨‍💻','مدیر کانال فناوری','مقاله‌ها قدیمی می‌شوند؛ نیاز: سئو و دامنه؛ توان پرداخت بالاتر.'],
+['🏢','مجموعه محتوایی','چند کانال و ادمین؛ نیاز: بکاپ و کنترل؛ مناسب Business.']]);
+fill('moat',[
+['🗂️','مدل دسته‌بندی','قابل دفاع اگر داده موضوعی جمع شود.'],
+['🔍','تجربه جست‌وجو','قابل دفاع با بهبود مداوم.'],
+['🤝','اعتماد مدیران','با نمونه‌کار و پشتیبانی ساخته می‌شود.'],
+['⚠️','انتشار خودکار','استاندارد و قابل کپی؛ مزیت حساب نمی‌شود.']]);
+fill('kpi',[
+['✅','فعال‌سازی','کانال‌های متصل و سایت‌های فعال.'],
+['⏱️','زمان تا اولین ارزش','دقایق از ثبت‌نام تا اولین سایت.'],
+['💰','تبدیل Free به Pro','پولی‌ها ÷ ثبت‌نام‌ها.'],
+['📉','ریزش ماهانه','مشتریان از دست‌رفته ÷ ابتدای ماه.'],
+['📈','MRR','مجموع اشتراک‌های فعال.'],
+['🎯','CAC','هزینه بازاریابی ÷ مشتریان جدید.']]);
+$('road').innerHTML=[['۱. اعتبارسنجی','مصاحبه، رقبا، Landing Page','معیار: ۱۰ پیش‌پرداخت'],['۲. توسعه MVP','اتصال، سایت، جست‌وجو، پنل','معیار: ۵ کانال فعال'],['۳. عرضه','کاربران اولیه، تست قیمت','معیار: تبدیل به Pro'],['۴. مقیاس','Business، SEO، بکاپ','معیار: MRR پایدار']].map(x=>`<div class="card ph rv"><h3>${x[0]}</h3><ul><li>${x[1]}</li><li>${x[2]}</li><li>خطر: وابستگی به بازخورد واقعی</li></ul></div>`).join('');
+const secs=[['home','خلاصه'],['s1','نقد'],['s2','ارزش'],['s4','بازار'],['s5','پرسونا'],['s6','رقبا'],['s7','مزیت'],['s8','پلن‌ها'],['s10','بازاریابی'],['s12','نقشه راه'],['s13','فنی'],['s15','مالی'],['s16','KPI'],['s17','ریسک'],['end','جمع‌بندی']];
+$('nav').insertAdjacentHTML('beforeend',secs.map(s=>`<a href="#${s[0]}" data-s="${s[0]}">${s[1]}</a>`).join(''));
+const links=[...document.querySelectorAll('nav a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(x=>io.observe(x));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.dataset.s===e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(s=>so.observe($(s[0])));
+const fa=n=>Math.round(n).toLocaleString('fa-IR');
+const S=[{n:'ثبت‌نام ماهانه',su:100,cv:.02,ch:.06,ar:250},{su:250,cv:.04,ch:.04,ar:300},{su:500,cv:.06,ch:.03,ar:350}];
+function calc(){
+ const s=S[+$('sc').value],fx=Math.max(0,+$('fx').value||0)*1e6;
+ $('as').innerHTML=`<li>ثبت‌نام جدید: ${fa(s.su)} در ماه</li><li>تبدیل به پولی: ${fa(s.cv*100)}٪</li><li>ریزش ماهانه: ${fa(s.ch*100)}٪</li><li>ARPU: ${fa(s.ar)} هزار تومان</li>`;
+ let p=0,be=null,rows=[];
+ for(let m=1;m<=36;m++){p=p*(1-s.ch)+s.su*s.cv;const mrr=p*s.ar*1e3;if(be===null&&mrr>=fx)be=m;if(m%12===0)rows.push([m,mrr]);}
+ $('net').textContent=be?`سربه‌سر در ماه ${fa(be)}`:'تا ماه ۳۶ سربه‌سر نمی‌شود';
+ $('net').style.color=be?'#1F7A5C':'#B0386B';
+ const mx=Math.max(...rows.map(r=>r[1]),fx,1);
+ $('bars').innerHTML=rows.map(r=>`<div class="bar"><div>ماه ${fa(r[0])}<span>${fa(r[1]/1e6)} م.ت</span></div><i style="width:${r[1]/mx*100}%;background:var(--m)"></i></div>`).join('')+`<div class="bar"><div>هزینه ثابت<span>${fa(fx/1e6)} م.ت</span></div><i style="width:${fx/mx*100}%;background:var(--p)"></i></div>`;
+}
+$('sc').onchange=$('fx').oninput=calc;calc();
+</script>
+</body>
+</html>
