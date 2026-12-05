@@ -4,9 +4,9 @@
   <img src="assets/banner.gif" width="100%" alt="Archive-Saaz animated banner">
 </p>
 
-<h1 align="right">آرشیوساز | Archive-Saaz</h1>
+<h1 align="center">آرشیوساز | Archive-Saaz</h1>
 
-<p align="right">
+<p align="center">
   <strong>از یک ایده تا شکل‌گیری یک کسب‌وکار</strong>
   <br>
   پرونده مستند توسعه یک استارتاپ؛ از تعریف مسئله و شکل‌گیری ایده تا تدوین و ارتقای طرح کسب‌وکار.
@@ -14,7 +14,7 @@
 
 <hr>
 
-<h2 align="left">👤 Student Profile</h2>
+<h2 align="right">👤 Student Profile</h2>
 
 <table dir="ltr" align="left" width="100%">
   <tr>
@@ -77,7 +77,7 @@
 
 <hr>
 
-<h2 align="left">Assignment Roadmap</h2>
+<h2 align="right">Assignment Roadmap</h2>
 
 <table dir="ltr" align="left" width="100%">
   <tr>
@@ -90,19 +90,19 @@
     <td>T1</td>
     <td>ایده‌ی استارتاپی</td>
     <td><a href="T1/README.md">README.md</a></td>
-    <td><a href="https://andiya-as.github.io/Archive-Saaz/T1/T1-Idea.html">مشاهده</a></td>
+    <td><a href="https://andiya-as.github.io/archive-saaz/T1/T1-Idea.html">مشاهده</a></td>
   </tr>
   <tr>
     <td>T2</td>
     <td>بیزینس پلن</td>
     <td><a href="T2/README.md">README.md</a></td>
-    <td><a href="https://andiya-as.github.io/Archive-Saaz/T2/T2-Business-Plan.html">مشاهده</a></td>
+    <td><a href="https://andiya-as.github.io/archive-saaz/T2/T2-Business-Plan.html">مشاهده</a></td>
   </tr>
   <tr>
     <td>T3</td>
     <td>پرامپت و بیزینس پلن ارتقایافته</td>
     <td><a href="T3/README.md">README.md</a> · <a href="T3/T3-Prompt.md">T3-Prompt.md</a></td>
-    <td><a href="https://andiya-as.github.io/Archive-Saaz/T3/T3-Improved-Business-Plan.html">مشاهده</a></td>
+    <td><a href="https://andiya-as.github.io/archive-saaz/T3/T3-Improved-Business-Plan.html">مشاهده</a></td>
   </tr>
   <tr>
     <td>T4</td>
