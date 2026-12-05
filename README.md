@@ -14,7 +14,7 @@
 
 <hr>
 
-<h2 align="right">👤 Student Profile</h2>
+<h2 align="left">👤 Student Profile</h2>
 
 <table dir="ltr" align="left" width="100%">
   <tr>
