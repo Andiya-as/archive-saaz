@@ -77,7 +77,7 @@
 
 <h2 align="right">Assignment Roadmap</h2>
 
-<table dir="rtl" align="center">
+<table dir="rtl" align="left">
   <tr>
     <th align="right">تمرین</th>
     <th align="right">موضوع</th>
@@ -104,6 +104,8 @@
     <td align="right"><a href="T4/README.md">T4/README.md</a></td>
   </tr>
 </table>
+
+<br clear="all">
 
 <hr>
 
