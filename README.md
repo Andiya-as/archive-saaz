@@ -102,7 +102,7 @@
     <td>T3</td>
     <td>پرامپت و بیزینس پلن ارتقایافته</td>
     <td><a href="T3/README.md">README.md</a> · <a href="T3/T3-Prompt.md">T3-Prompt.md</a></td>
-    <td><a href="https://andiya-as.github.io/archive-saaz/T3/T3-Improved-Business-Plan.html">مشاهده</a></td>
+    <td><a href="https://github.com/Andiya-as/archive-saaz/blob/main/T3/T3-Improved-Business-Plan.html">مشاهده در گیت‌هاب</a> · <a href="https://andiya-as.github.io/archive-saaz/T3/T3-Improved-Business-Plan.html">اجرا</a></td>
   </tr>
   <tr>
     <td>T4</td>
