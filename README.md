@@ -16,7 +16,7 @@
 
 <h2 align="right">👤 Student Profile</h2>
 
-<table dir="rtl" align="right">
+<table dir="rtl" align="center">
   <tr>
     <th align="right">مشخصات</th>
     <th align="right">اطلاعات</th>
@@ -42,8 +42,6 @@
     <td align="right"><a href="https://t.me/i_andiyaa">@i_andiyaa</a></td>
   </tr>
 </table>
-
-<br clear="all">
 
 <hr>
 
@@ -79,7 +77,7 @@
 
 <h2 align="right">Assignment Roadmap</h2>
 
-<table dir="rtl" align="right">
+<table dir="rtl" align="center">
   <tr>
     <th align="right">تمرین</th>
     <th align="right">موضوع</th>
@@ -87,36 +85,5 @@
   </tr>
   <tr>
     <td align="right">T1</td>
-    <td align="right">ایده‌ی استارتاپی</td>
-    <td align="right"><a href="T1/README.md">T1/README.md</a></td>
-  </tr>
-  <tr>
-    <td align="right">T2</td>
-    <td align="right">بیزینس پلن</td>
-    <td align="right"><a href="T2/README.md">T2/README.md</a></td>
-  </tr>
-  <tr>
-    <td align="right">T3</td>
-    <td align="right">پرامپت و بیزینس پلن ارتقایافته</td>
-    <td align="right"><a href="T3/README.md">T3/README.md</a></td>
-  </tr>
-  <tr>
-    <td align="right">T4</td>
-    <td align="right">حساب‌های GitHub و LinkedIn</td>
-    <td align="right"><a href="T4/README.md">T4/README.md</a></td>
-  </tr>
-</table>
-
-<br clear="all">
-
-<hr>
-
-<p align="center">
-  <strong>ARCHIVE-SAAZ</strong>
-  <br>
-  Turning scattered content into organized knowledge.
-  <br>
-  <sub>Startup Project · 2026</sub>
-</p>
-
-</div>
+    <td align="r
+    
