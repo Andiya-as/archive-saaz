@@ -14,15 +14,36 @@
 
 <hr>
 
-## 👤 Student Profile
+<h2 align="right">👤 Student Profile</h2>
 
-| مشخصات | اطلاعات |
-|---|---|
-| نام و نام خانوادگی | آندیا آسکانی |
-| شماره دانشجویی | 404303053 |
-| GitHub | [github.com/Andiya-as](https://github.com/Andiya-as) |
-| LinkedIn | [Andiya Askani](https://www.linkedin.com/in/andiya-askani-99787844b) |
-| Telegram | [@i_andiyaa](https://t.me/i_andiyaa) |
+<table dir="ltr" align="left" width="100%">
+  <tr>
+    <th>مشخصات</th>
+    <th>اطلاعات</th>
+  </tr>
+  <tr>
+    <td>نام و نام خانوادگی</td>
+    <td>آندیا آسکانی</td>
+  </tr>
+  <tr>
+    <td>شماره دانشجویی</td>
+    <td>404303053</td>
+  </tr>
+  <tr>
+    <td>GitHub</td>
+    <td><a href="https://github.com/Andiya-as">github.com/Andiya-as</a></td>
+  </tr>
+  <tr>
+    <td>LinkedIn</td>
+    <td><a href="https://www.linkedin.com/in/andiya-askani-99787844b">Andiya Askani</a></td>
+  </tr>
+  <tr>
+    <td>Telegram</td>
+    <td><a href="https://t.me/i_andiyaa">@i_andiyaa</a></td>
+  </tr>
+</table>
+
+<br clear="all">
 
 <hr>
 
@@ -56,14 +77,42 @@
 
 <hr>
 
-## Assignment Roadmap
+<h2 align="right">Assignment Roadmap</h2>
 
-| تمرین | موضوع | فایل | نسخه‌ی طراحی‌شده |
-|---|---|---|---|
-| T1 | ایده‌ی استارتاپی | [README.md](T1/README.md) | [مشاهده](T1/T1-Idea.html) |
-| T2 | بیزینس پلن | [README.md](T2/README.md) | [مشاهده](T2/T2-Business-Plan.html) |
-| T3 | پرامپت و بیزینس پلن ارتقایافته | [README.md](T3/README.md) · [T3-Prompt.md](T3/T3-Prompt.md) | [مشاهده](T3/T3-Improved-Business-Plan.html) |
-| T4 | حساب‌های GitHub و LinkedIn | [README.md](T4/README.md) | — |
+<table dir="ltr" align="left" width="100%">
+  <tr>
+    <th>تمرین</th>
+    <th>موضوع</th>
+    <th>فایل</th>
+    <th>نسخه‌ی طراحی‌شده</th>
+  </tr>
+  <tr>
+    <td>T1</td>
+    <td>ایده‌ی استارتاپی</td>
+    <td><a href="T1/README.md">README.md</a></td>
+    <td><a href="T1/T1-Idea.html">مشاهده</a></td>
+  </tr>
+  <tr>
+    <td>T2</td>
+    <td>بیزینس پلن</td>
+    <td><a href="T2/README.md">README.md</a></td>
+    <td><a href="T2/T2-Business-Plan.html">مشاهده</a></td>
+  </tr>
+  <tr>
+    <td>T3</td>
+    <td>پرامپت و بیزینس پلن ارتقایافته</td>
+    <td><a href="T3/README.md">README.md</a> · <a href="T3/T3-Prompt.md">T3-Prompt.md</a></td>
+    <td><a href="T3/T3-Improved-Business-Plan.html">مشاهده</a></td>
+  </tr>
+  <tr>
+    <td>T4</td>
+    <td>حساب‌های GitHub و LinkedIn</td>
+    <td><a href="T4/README.md">README.md</a></td>
+    <td>—</td>
+  </tr>
+</table>
+
+<br clear="all">
 
 <hr>
 
