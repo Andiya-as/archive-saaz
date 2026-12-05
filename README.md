@@ -4,9 +4,9 @@
   <img src="assets/banner.gif" width="100%" alt="Archive-Saaz animated banner">
 </p>
 
-<h1 align="center">آرشیوساز | Archive-Saaz</h1>
+<h1 align="right">آرشیوساز | Archive-Saaz</h1>
 
-<p align="center">
+<p align="right">
   <strong>از یک ایده تا شکل‌گیری یک کسب‌وکار</strong>
   <br>
   پرونده مستند توسعه یک استارتاپ؛ از تعریف مسئله و شکل‌گیری ایده تا تدوین و ارتقای طرح کسب‌وکار.
@@ -77,7 +77,7 @@
 
 <hr>
 
-<h2 align="right">Assignment Roadmap</h2>
+<h2 align="left">Assignment Roadmap</h2>
 
 <table dir="ltr" align="left" width="100%">
   <tr>
