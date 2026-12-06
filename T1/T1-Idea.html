@@ -71,10 +71,11 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 32px}
 .vtabs a:focus-visible{outline:3px solid var(--vd);outline-offset:2px}
 nav{top:calc(48px + env(safe-area-inset-top,0px)) !important}
 html{scroll-padding-top:calc(112px + env(safe-area-inset-top,0px)) !important}
+.credit{margin-top:10px;font-size:13px;line-height:1.9}.credit span{display:block}
 </style>
 </head>
 <body>
-<div class="vtabs" aria-label="نسخه‌های آرشیو‌ساز"><a href="../T1/T1-Idea.html" class="cur" aria-current="page">T1 ایده</a><a href="../T2/T2-Business-Plan.html">T2 بیزینس پلن</a><a href="../T3/T3-Improved-Business-Plan.html">T3 نسخه‌ی بهبودیافته</a></div>
+<div class="vtabs" aria-label="نسخه‌های آرشیو‌ساز"><a href="../T1/T1-Idea.html" data-d="T1" data-f="T1-Idea.html" class="cur" aria-current="page">T1 ایده</a><a href="../T2/T2-Business-Plan.html" data-d="T2" data-f="T2-Business-Plan.html">T2 بیزینس پلن</a><a href="../T3/T3-Improved-Business-Plan.html" data-d="T3" data-f="T3-Improved-Business-Plan.html">T3 نسخه‌ی بهبودیافته</a><a href="../T4/T4-Profile.html" data-d="T4" data-f="T4-Profile.html">T4 مشخصات</a></div>
 <nav id="nav"><b>آرشیو‌ساز</b></nav>
 
 <section id="home" class="hero">
@@ -170,7 +171,7 @@ html{scroll-padding-top:calc(112px + env(safe-area-inset-top,0px)) !important}
   <a class="btn" href="#home">بازگشت به ابتدا</a>
  </div>
 </section>
-<footer>آرشیو‌ساز؛ نسخه معرفی ایده. محتوای این صفحه مفهومی است و آمار یا ادعای اثبات‌شده ندارد.</footer>
+<footer>آرشیو‌ساز؛ نسخه معرفی ایده. محتوای این صفحه مفهومی است و آمار یا ادعای اثبات‌شده ندارد.<div class="credit"><span dir="ltr">Creator: Andiya</span><span>سازنده: آندیا اسکانی</span></div></footer>
 
 <script>
 const $=id=>document.getElementById(id);
@@ -232,6 +233,28 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(x=>io.observe(x));
 const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.dataset.s===e.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
 secs.forEach(s=>so.observe($(s[0])));
+</script>
+<script>
+(function(){
+var nav=document.querySelector('.vtabs');if(!nav)return;
+var seg=location.pathname.split('/');
+var inTFolder=/^T\d$/i.test(decodeURIComponent(seg[seg.length-2]||''));
+function guess(a){var f=a.getAttribute('data-f'),d=a.getAttribute('data-d');return inTFolder?'../'+d+'/'+f:f;}
+var links=nav.querySelectorAll('a[data-f]');
+for(var i=0;i<links.length;i++){if(!links[i].classList.contains('cur'))links[i].setAttribute('href',guess(links[i]));}
+nav.addEventListener('click',function(e){
+var a=e.target.closest('a[data-f]');
+if(!a||a.classList.contains('cur')||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;
+if(location.protocol==='file:')return;
+e.preventDefault();
+var f=a.getAttribute('data-f'),d=a.getAttribute('data-d');
+var c=[guess(a),f,'../'+f,'../'+d+'/'+f];
+(function next(i){
+if(i>=c.length){location.href=c[0];return;}
+fetch(c[i],{method:'HEAD'}).then(function(r){if(r.ok){location.href=c[i];}else{next(i+1);}}).catch(function(){next(i+1);});
+})(0);
+});
+})();
 </script>
 </body>
 </html>
