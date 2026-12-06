@@ -72,10 +72,11 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 32px}
 .vtabs a:focus-visible{outline:3px solid var(--vd);outline-offset:2px}
 nav{top:calc(48px + env(safe-area-inset-top,0px)) !important}
 html{scroll-padding-top:calc(112px + env(safe-area-inset-top,0px)) !important}
+.credit{margin-top:10px;font-size:13px;line-height:1.9}.credit span{display:block}
 </style>
 </head>
 <body>
-<div class="vtabs" aria-label="نسخه‌های آرشیو‌ساز"><a href="../T1/T1-Idea.html">T1 ایده</a><a href="../T2/T2-Business-Plan.html">T2 بیزینس پلن</a><a href="../T3/T3-Improved-Business-Plan.html" class="cur" aria-current="page">T3 نسخه‌ی بهبودیافته</a></div>
+<div class="vtabs" aria-label="نسخه‌های آرشیو‌ساز"><a href="../T1/T1-Idea.html" data-d="T1" data-f="T1-Idea.html">T1 ایده</a><a href="../T2/T2-Business-Plan.html" data-d="T2" data-f="T2-Business-Plan.html">T2 بیزینس پلن</a><a href="../T3/T3-Improved-Business-Plan.html" data-d="T3" data-f="T3-Improved-Business-Plan.html" class="cur" aria-current="page">T3 نسخه‌ی بهبودیافته</a><a href="../T4/T4-Profile.html" data-d="T4" data-f="T4-Profile.html">T4 مشخصات</a></div>
 <nav id="nav"><b>آرشیو‌ساز</b></nav>
 
 <section id="home" class="hero">
@@ -249,7 +250,7 @@ html{scroll-padding-top:calc(112px + env(safe-area-inset-top,0px)) !important}
   <li>ویجت فید: jotform.com/website-widgets/telegram-feed و elfsight.com/telegram-feed-widget</li>
  </ul>
 </section>
-<footer>آرشیو‌ساز؛ بیزینس پلن حرفه‌ای. اعداد مالی و قیمت‌ها فرضی‌اند، نه واقعیت اثبات‌شده بازار.</footer>
+<footer>آرشیو‌ساز؛ بیزینس پلن حرفه‌ای. اعداد مالی و قیمت‌ها فرضی‌اند، نه واقعیت اثبات‌شده بازار.<div class="credit"><span dir="ltr">Creator: Andiya</span><span>سازنده: آندیا اسکانی</span></div></footer>
 
 <script>
 const $=id=>document.getElementById(id);
@@ -296,6 +297,28 @@ function calc(){
  $('bars').innerHTML=rows.map(r=>`<div class="bar"><div>ماه ${fa(r[0])}<span>${fa(r[1]/1e6)} م.ت</span></div><i style="width:${r[1]/mx*100}%;background:var(--m)"></i></div>`).join('')+`<div class="bar"><div>هزینه ثابت<span>${fa(fx/1e6)} م.ت</span></div><i style="width:${fx/mx*100}%;background:var(--p)"></i></div>`;
 }
 $('sc').onchange=$('fx').oninput=calc;calc();
+</script>
+<script>
+(function(){
+var nav=document.querySelector('.vtabs');if(!nav)return;
+var seg=location.pathname.split('/');
+var inTFolder=/^T\d$/i.test(decodeURIComponent(seg[seg.length-2]||''));
+function guess(a){var f=a.getAttribute('data-f'),d=a.getAttribute('data-d');return inTFolder?'../'+d+'/'+f:f;}
+var links=nav.querySelectorAll('a[data-f]');
+for(var i=0;i<links.length;i++){if(!links[i].classList.contains('cur'))links[i].setAttribute('href',guess(links[i]));}
+nav.addEventListener('click',function(e){
+var a=e.target.closest('a[data-f]');
+if(!a||a.classList.contains('cur')||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;
+if(location.protocol==='file:')return;
+e.preventDefault();
+var f=a.getAttribute('data-f'),d=a.getAttribute('data-d');
+var c=[guess(a),f,'../'+f,'../'+d+'/'+f];
+(function next(i){
+if(i>=c.length){location.href=c[0];return;}
+fetch(c[i],{method:'HEAD'}).then(function(r){if(r.ok){location.href=c[i];}else{next(i+1);}}).catch(function(){next(i+1);});
+})(0);
+});
+})();
 </script>
 </body>
 </html>
