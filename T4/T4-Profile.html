@@ -59,15 +59,22 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:8px 16px 32px}
 </main>
 <footer>آرشیو‌ساز؛ نسخه مشخصات سازنده.</footer>
 <script>
-(function(){var nav=document.querySelector('.vtabs');if(!nav)return;
+(function(){
+var nav=document.querySelector('.vtabs');if(!nav)return;
+var seg=location.pathname.split('/');
+var inTFolder=/^T\d$/i.test(decodeURIComponent(seg[seg.length-2]||''));
+function guess(a){var f=a.getAttribute('data-f'),d=a.getAttribute('data-d');return inTFolder?'../'+d+'/'+f:f;}
+var links=nav.querySelectorAll('a[data-f]');
+for(var i=0;i<links.length;i++){if(!links[i].classList.contains('cur'))links[i].setAttribute('href',guess(links[i]));}
 nav.addEventListener('click',function(e){
 var a=e.target.closest('a[data-f]');
 if(!a||a.classList.contains('cur')||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;
+if(location.protocol==='file:')return;
 e.preventDefault();
 var f=a.getAttribute('data-f'),d=a.getAttribute('data-d');
-var c=[f,'../'+f,'../'+d+'/'+f,a.getAttribute('href')];
+var c=[guess(a),f,'../'+f,'../'+d+'/'+f];
 (function next(i){
-if(i>=c.length-1){location.href=c[c.length-1];return;}
+if(i>=c.length){location.href=c[0];return;}
 fetch(c[i],{method:'HEAD'}).then(function(r){if(r.ok){location.href=c[i];}else{next(i+1);}}).catch(function(){next(i+1);});
 })(0);
 });
